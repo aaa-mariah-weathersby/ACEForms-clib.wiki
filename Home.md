@@ -1,0 +1,1 @@
+This is the templated application we will use to create components and their tests for ACE applications.
